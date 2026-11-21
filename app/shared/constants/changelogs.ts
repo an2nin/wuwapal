@@ -1,5 +1,9 @@
 export const CHANGELOGS = [
   {
+    date: '2026-11-21',
+    changes: ['Adds New Voyage and Reverb resonator and weapon banners', 'Updates import script'],
+  },
+  {
     date: '2026-06-08',
     changes: ['Adds 3.4 characters, weapons and banners'],
   },

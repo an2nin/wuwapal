@@ -3,8 +3,8 @@ import { toast } from 'sonner';
 import { Button } from '@/shared/components/ui/button';
 import { Card, CardContent } from '@/shared/components/ui/card';
 
-const scriptUrl = `https://wuwapal.com/scripts/import.ps1`;
-const copyText = `iwr -useb ${scriptUrl} | iex`;
+const scriptUrl = `https://raw.githubusercontent.com/an2nin/trackmypulls-gacha-data/master/static/import/wuwapal.ps1`;
+const copyText = `iwr -useb "${scriptUrl}" | iex`;
 
 export default function CopyCardAutomatic() {
   const handleCopy = () => {
